@@ -1,0 +1,40 @@
+# Environment & Secrets (NEVER commit API IDs, hashes, or session keys)
+.env
+.env.*
+!.env.example
+*.session
+*.key
+*.pfx
+*.cer
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Rust
+core_rust/target/
+**/*.rs.bk
+
+# Flutter / Dart
+ui_flutter/.dart_tool/
+ui_flutter/.packages
+ui_flutter/build/
+ui_flutter/.flutter-plugins
+ui_flutter/.flutter-plugins-dependencies
+ui_flutter/windows/flutter/ephemeral/
+ui_flutter/*.iml
+ui_flutter/.idea/
+
+# .NET / C# / Visual Studio
+win_helper_cs/bin/
+win_helper_cs/obj/
+*.user
+*.suo
+.vs/
+
+# Build / Dist / Temp artifacts
+dist/
+*.tmp
+*.tv-dl-tmp
+*.tvenc

@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.sln text eol=crlf
+*.csproj text eol=crlf
+*.manifest text eol=crlf
+
+# GitHub Linguist classification
+*.rs linguist-language=Rust
+*.dart linguist-language=Dart
+*.cs linguist-language=C#

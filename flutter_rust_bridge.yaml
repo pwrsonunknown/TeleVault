@@ -1,0 +1,8 @@
+rust_input: crate::api
+rust_root: core_rust/
+dart_root: ui_flutter/
+dart_output: ui_flutter/lib/src/rust
+c_output: ui_flutter/windows/runner/bridge_generated.h
+full_dep: false
+web: false
+build_runner: false
